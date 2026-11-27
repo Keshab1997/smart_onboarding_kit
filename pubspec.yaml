@@ -1,0 +1,21 @@
+name: smart_onboarding_kit
+description: >-
+  Drop-in Flutter first-launch onboarding flow with live English/Bangla
+  language switcher, Material 3 walkthrough slides, and automatic version-aware
+  "What's New" release highlights sheet.
+version: 0.1.0
+repository: https://github.com/Keshab1997/smart_onboarding_kit
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+  flutter: '>=3.22.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.3.2
+
+dev_dependencies:
+  flutter_lints: ^5.0.0
+  flutter_test:
+    sdk: flutter
